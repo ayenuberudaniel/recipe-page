@@ -7,7 +7,7 @@ My solution to a Frontend Mentor challenge.
 ## Links
 
 - Solution: https://github.com/ayenuberudaniel/recipe-page
-- Live site: paste-your-vercel-link
+- Live site:https://ayenuberu-recipe-page.vercel.app/
 
 ## Built with
 
